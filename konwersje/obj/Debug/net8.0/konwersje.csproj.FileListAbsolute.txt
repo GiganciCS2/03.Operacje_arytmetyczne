@@ -1,0 +1,14 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\konwersje.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\konwersje.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\konwersje.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\konwersje.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\bin\Debug\net8.0\konwersje.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\bin\Debug\net8.0\konwersje.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\bin\Debug\net8.0\konwersje.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\bin\Debug\net8.0\konwersje.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\bin\Debug\net8.0\konwersje.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\konwersje.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\refint\konwersje.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\konwersje.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\konwersje.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\konwersje\obj\Debug\net8.0\ref\konwersje.dll

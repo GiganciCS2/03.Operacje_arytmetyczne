@@ -1,0 +1,14 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\zadania.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\zadania.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\zadania.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\zadania.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\bin\Debug\net8.0\zadania.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\bin\Debug\net8.0\zadania.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\bin\Debug\net8.0\zadania.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\bin\Debug\net8.0\zadania.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\bin\Debug\net8.0\zadania.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\zadania.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\refint\zadania.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\zadania.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\zadania.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\zadania\obj\Debug\net8.0\ref\zadania.dll

@@ -1,0 +1,14 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\bin\Debug\net8.0\operacje_arytmetyczne.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\bin\Debug\net8.0\operacje_arytmetyczne.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\bin\Debug\net8.0\operacje_arytmetyczne.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\bin\Debug\net8.0\operacje_arytmetyczne.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\bin\Debug\net8.0\operacje_arytmetyczne.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\operacje_arytmetyczne.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\operacje_arytmetyczne.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\operacje_arytmetyczne.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\operacje_arytmetyczne.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\operacje_arytmetyczne.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\refint\operacje_arytmetyczne.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\operacje_arytmetyczne.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\operacje_arytmetyczne.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\03_Operacje-arytmetyczne\source_code\operacje_arytmetyczne\obj\Debug\net8.0\ref\operacje_arytmetyczne.dll
